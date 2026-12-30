@@ -1,0 +1,11 @@
+{
+  "packageName": "com.naamjap.counter",
+  "appName": "Naam Jap",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkFileName": "NaamJap-v1.0.0-release.apk",
+  "apkUrl": "https://github.com/Abhirup-Sahoo/naam-jap-updates/releases/download/v1.0.0/NaamJap-v1.0.0-release.apk",
+  "sha256": "8827019D8E7ECBCA99CF9B0ABE6E2F21814F215A67708396E5BA18BE5E13FDC5",
+  "forceUpdate": false,
+  "releaseNotes": "Initial release v1.0.0: Live voice chant detection, manual tap counter, separate multi-deity tracking, 108 Mala ring, Grand Total, Bengali/English UI, and custom mantra support."
+}
