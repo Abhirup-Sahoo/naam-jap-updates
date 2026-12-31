@@ -1,11 +1,11 @@
 {
   "packageName": "io.github.abhirupsahoo.japvaani",
   "appName": "JapVaani",
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkFileName": "JapVaani-v1.0.0-release.apk",
-  "apkUrl": "https://github.com/Abhirup-Sahoo/naam-jap-updates/releases/download/v1.0.0/JapVaani-v1.0.0-release.apk",
-  "sha256": "3984BDA7DC9D6A9396CA01BC18C3CB5B99AE5AE9C2CC1B63A31D59F666A5C885",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkFileName": "JapVaani-v1.1.0-release.apk",
+  "apkUrl": "https://github.com/Abhirup-Sahoo/naam-jap-updates/releases/download/v1.1.0/JapVaani-v1.1.0-release.apk",
+  "sha256": "A1621B4AAEECAA308511ACFBC2643F68E2F931C95F9C51D33CEEE0BD14F08441",
   "forceUpdate": false,
-  "releaseNotes": "Initial release v1.0.0 of JapVaani: Live voice chant detection, manual tap counter, separate multi-deity tracking, 108 Mala ring, Grand Total, Bengali/English UI, custom mantras, and built-in in-app updates."
+  "releaseNotes": "v1.1.0: Added Eyes-Closed Focus Tap Mode, Volume Up/Down button counting, Daily Goal & 7-Day Streak chart, 108 Mala celebration with haptic feedback, Hindi UI (EN/বাংলা/हिन्दी), JSON Backup & Restore, and embedded custom golden Mala launcher icon."
 }
