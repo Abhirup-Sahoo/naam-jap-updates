@@ -6,12 +6,12 @@ This repository hosts only the signed release APKs and update manifest (`version
 
 - **Update Manifest (`version.json`):**  
   `https://raw.githubusercontent.com/Abhirup-Sahoo/naam-jap-updates/main/version.json`
-- **Latest Release APK (`v1.1.0`):**  
-  `https://github.com/Abhirup-Sahoo/naam-jap-updates/releases/download/v1.1.0/JapVaani-v1.1.0-release.apk`
+- **Latest Release APK (`v1.2.0`):**  
+  `https://github.com/Abhirup-Sahoo/naam-jap-updates/releases/download/v1.2.0/JapVaani-v1.2.0-release.apk`
 
 ## Current Version
 
 - **App Name:** `JapVaani`
 - **Package ID:** `io.github.abhirupsahoo.japvaani`
-- **Version:** `1.1.0` (`versionCode: 2`)
-- **SHA-256:** `A1621B4AAEECAA308511ACFBC2643F68E2F931C95F9C51D33CEEE0BD14F08441`
+- **Version:** `1.2.0` (`versionCode: 3`)
+- **SHA-256:** `7A86A5173EB9D3B55FA6BA4570EEBBEC896219DF59AE0BB4A081EAC748D59B1A`

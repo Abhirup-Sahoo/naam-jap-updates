@@ -1,11 +1,11 @@
 {
   "packageName": "io.github.abhirupsahoo.japvaani",
   "appName": "JapVaani",
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkFileName": "JapVaani-v1.1.0-release.apk",
-  "apkUrl": "https://github.com/Abhirup-Sahoo/naam-jap-updates/releases/download/v1.1.0/JapVaani-v1.1.0-release.apk",
-  "sha256": "A1621B4AAEECAA308511ACFBC2643F68E2F931C95F9C51D33CEEE0BD14F08441",
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkFileName": "JapVaani-v1.2.0-release.apk",
+  "apkUrl": "https://github.com/Abhirup-Sahoo/naam-jap-updates/releases/download/v1.2.0/JapVaani-v1.2.0-release.apk",
+  "sha256": "7A86A5173EB9D3B55FA6BA4570EEBBEC896219DF59AE0BB4A081EAC748D59B1A",
   "forceUpdate": false,
-  "releaseNotes": "v1.1.0: Added Eyes-Closed Focus Tap Mode, Volume Up/Down button counting, Daily Goal & 7-Day Streak chart, 108 Mala celebration with haptic feedback, Hindi UI (EN/বাংলা/हिन्दी), JSON Backup & Restore, and embedded custom golden Mala launcher icon."
+  "releaseNotes": "v1.2.0: Redesigned 3-tab Material 3 UI (Chant, Deities, Insights), 100% Offline Cadence detection + offline-first Smart Speech, Home Screen +1 Tap Widget, Daily Jap Reminder notifications, 7-day Streak & Daily Goal chart, Eyes-Closed Focus Mode, Volume key counting, and Hindi UI."
 }
